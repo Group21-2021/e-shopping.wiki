@@ -40,7 +40,7 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 |1.0 Planning(phase)|Planning – prepare meeting|Team members meeting (workshop)|4 hours|0|
 
 # Meeting Reports
-
+![223299713631523632.jpg](https://i.loli.net/2021/10/17/azjbhnONr6IimqF.jpg)
 ## Gantt Chart
 
 [Gantt Chart](https://ufile.io/bmgsghqf)
