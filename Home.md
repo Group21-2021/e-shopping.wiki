@@ -32,14 +32,16 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 
 ## Resource List
 
+![bc74e06eef74dcf0e2e868f0d81f64e.png](https://i.loli.net/2021/10/17/OjixRB35QDmvL9K.png)
+
 |Deliverable||Resource name |Amount of resource required in (hours) or (number of items) |Cost|
 |--|--|--|--|--|
 |Tasks|Description|
 |1.0 Planning(phase)|Planning – prepare meeting|Team members meeting (workshop)|4 hours|0|
 
+# Meeting Reports
 
-
-
+## Gantt Chart
 
 
 
