@@ -6,13 +6,8 @@
 * Mengze Chen
 * Dazhong Shen 
 
-## Stakeholder register
 
-Group 21.html
-
-Group 21
-
-# Stakeholder register
+##  Stakeholder register
 
 In this table, we group (21) had completed our stakeholder register for proposed e-commerce website.
 
