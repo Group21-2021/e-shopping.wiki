@@ -1,6 +1,10 @@
 # Welcome to the e-shopping wiki!
 
 ## Introducation
+* Yufan Li
+* Keyi Wang
+* Mengze Chen
+* Dazhong Shen 
 
 ## Stakeholder register
 
