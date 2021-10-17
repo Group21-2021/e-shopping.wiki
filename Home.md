@@ -43,7 +43,7 @@ PERSONA PHOTO|QUOTATION|NAME|AGE|GENDER|LOCATION|OCCUPATION|JOB TITLE|HIGHEST LE
 
 ## Gantt Chart
 
-
+[Gantt Chart](https://ufile.io/bmgsghqf)
 
 
 
